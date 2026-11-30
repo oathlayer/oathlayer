@@ -1,0 +1,15 @@
+{
+  "name": "oathlayer",
+  "owner": {
+    "name": "Oathlayer",
+    "url": "https://oathlayer.com"
+  },
+  "plugins": [
+    {
+      "name": "oathlayer",
+      "source": "./",
+      "description": "Verify AI answers, legal citations and quotes against public and official sources, with a permanent Doc ID for every check."
+    }
+  ],
+  "description": "Oathlayer for Claude: verify answers, citations and quotes with a Doc ID for every check."
+}

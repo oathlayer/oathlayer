@@ -1,0 +1,21 @@
+{
+  "name": "oathlayer",
+  "version": "1.0.0",
+  "description": "Verify AI answers, legal citations and quotes against public and official sources, with a permanent Doc ID for every check.",
+  "author": {
+    "name": "Oathlayer",
+    "url": "https://oathlayer.com"
+  },
+  "homepage": "https://oathlayer.com",
+  "repository": "https://github.com/oathlayer/oathlayer",
+  "keywords": [
+    "verification",
+    "fact-check",
+    "citations",
+    "legal",
+    "trust",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://oathlayer.com/privacy-policy"
+}

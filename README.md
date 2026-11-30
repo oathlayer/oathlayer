@@ -1,54 +1,110 @@
-# Oathlayer
+<p align="center">
+  <img src="https://oathlayer.com/gate/icon.png" alt="Oathlayer logo" width="96">
+</p>
 
-**Trust is everything.** Oathlayer is an independent check on AI answers. It checks each answer against independent sources, gives it a clear verification tag, and records it with a permanent doc number that anyone can look up for free.
+<h1 align="center">Oathlayer</h1>
 
-Oathlayer reports what happened. It does not judge right or wrong for you. It works on any topic and with any AI model.
+<p align="center"><strong>Trust Is Everything.</strong><br>Verify AI answers, citations, quotes and agent actions before anyone relies on them.</p>
 
-## Ways to use it
+<p align="center"><a href="https://oathlayer.com">oathlayer.com</a> · <a href="https://oathlayer.com/ask">Ask Oathlayer</a> · <a href="https://oathlayer.com/verify">Verify a Doc ID</a> · <a href="https://oathlayer.com/docs">API Docs</a> · <a href="https://oathlayer.com/pricing">Pricing</a></p>
 
-- **Ask Oathlayer** at [oathlayer.com/ask](https://oathlayer.com/ask): ask a question or paste up to 5 legal citations and get a clear table of results. No programming needed.
-- **API** for your own apps: [oathlayer.com/docs](https://oathlayer.com/docs)
-- **AI agents (MCP):** connect to `https://mcp.oathlayer.com` and use the `verify_output` tool.
+---
 
-## Free trial
+Oathlayer is an independent check on AI. It checks answers against public and official sources, tags each one with how far it can be trusted, and records every check with a permanent **Doc ID** that anyone can look up for free. It works on any topic and with any AI model.
 
-5 free verifications. No card needed. Start at [oathlayer.com/signup](https://oathlayer.com/signup).
+## What Oathlayer does
 
-## The Five Pillars of Trust
+**Verified answers**
+- Every answer is checked against public and official sources and gets one of the Six Pillars of Trust (below).
+- Every check gets a Doc ID. Anyone can confirm it at [oathlayer.com/verify](https://oathlayer.com/verify), free, with no account. Each Doc ID also shows the type of plan used (Personal, Business, Agent or Free).
+- Questions with several parts, and long stories or scenarios, are split into checkable questions, each with its own tag.
+- When a question is unclear, the answer says which question was checked ("Answering: ...").
+
+**Citations and quotes**
+- Legal citations for the US, UK and Canada: cases, statutes, regulations and court rules, up to 20 at a time. Academic references in APA and MLA styles.
+- Says what is wrong and shows the correct version. Warns when a case is reported overruled, reversed or vacated, or a law repealed.
+- **Quote checks:** words in quotation marks before a case citation are checked word for word against the opinion. Any difference is shown, and your text is never changed.
+
+**Documents**
+- Upload a PDF or Word file and every claim and citation in it is checked, with one report Doc ID.
+- Warns about hidden instructions aimed at AI (prompt injection).
+
+**AI Agent Permissions**
+- Rules live in Oathlayer, outside the agent, so the agent cannot change or forget them.
+- Each action goes ahead, is fact-checked first, or waits for a person. Anything not on the list waits for a person.
+- Approvals with Agent Teams, urgency levels (Flash, Immediate, Priority, Routine), email alerts and phone pop-ups.
+- **Work checks:** the agent cannot say "done" until it has really done the required steps.
+- Every decision is recorded, kept as long as you choose, and can be exported for auditors.
+
+**Memory and safety**
+- Verified memory: confirmed facts are reused for free for 30 days.
+- Watch: remembered facts are re-checked every week, and you are told if one changes.
+- Prompt injection check on agent messages and documents.
+
+## The Six Pillars of Trust
 
 | Tag | Meaning |
 | --- | --- |
-| Verification Successful - Oath Approved | Passed the verification threshold. |
-| Verification Threshold Not Met | A strong answer that did not pass the threshold. Double check it. |
-| Various Perspectives Apply | A valid answer exists, but reasonable people may see it differently. |
-| Complex Question - Threshold Reserved | Needs specialist knowledge. An answer is given, but the threshold is reserved. |
-| Clarity Needed to Continue | The question is too unclear to check. Ask again with more detail. |
+| **Oath Approved** | We trust it. It passed the verification threshold. Use it freely. |
+| **Supported, Not Confirmed** | Backed by sources, but not strongly enough for Oath Approved. Likely right, check the key points. |
+| **Not Confirmed** | No source backed this answer. It comes from general knowledge. Check it before relying on it. |
+| **Perspectives Apply** | A valid answer exists, but reasonable people may see it differently. |
+| **Expert Review Advised** | Needs specialist knowledge. An answer is given, but have an expert look at it. |
+| **Clarity Needed** | The question is too unclear to check. Ask it again with more detail. |
 
-## Citation Checks
+## Citation and quote results
 
-Paste a case citation and Oathlayer checks it against official court sources. Each citation gets a short tag:
-
-| Short tag | Meaning |
+| Citation | Meaning |
 | --- | --- |
-| **Confirmed** | Found on official court or government sources. |
+| **Confirmed** | Found on trusted legal sites. |
 | **Unofficial** | Found, but only on unofficial sites. Check it before relying on it. |
 | **Mismatched** | Part of the citation does not match the real case. The correct version is shown. |
 | **Not found** | Cannot be found in available sources. |
 
-If trusted sources report that a case has been overruled, the result also shows *Reported overruled*.
+| Quote | Meaning |
+| --- | --- |
+| **Found Word for Word** | The quoted words appear exactly in the opinion. |
+| **Close but Changed** | Each difference is listed, with the real wording below. |
+| **Not Found in This Case** | The opinion was found, but it does not contain these words. |
+| **Could Not Be Checked** | No free copy of the opinion could be opened. Oathlayer says why. |
 
-This checks the citation only, not whether the case supports your argument.
+Citation checks confirm the citation and the quote, not whether the case supports your argument.
 
-## Every answer is documented
+## Ways to use it
 
-Every answer gets a unique doc number. Anyone can check that it is genuine at [oathlayer.com/verify](https://oathlayer.com/verify), free and with no account.
+- **Ask Oathlayer** at [oathlayer.com/ask](https://oathlayer.com/ask). No programming needed.
+- **Claude connector:** add `https://mcp.oathlayer.com` in Claude and sign in. No API key to copy.
+- **Claude Code plugin** (this repository):
+  ```
+  /plugin marketplace add oathlayer/oathlayer
+  /plugin install oathlayer@oathlayer
+  ```
+- **Claude Code hooks** for AI Agent Permissions and Work checks: see [oathlayer.com/docs](https://oathlayer.com/docs).
+- **API** for any app or agent: [oathlayer.com/docs](https://oathlayer.com/docs). Call `/api/gate` before an action and `/api/gate/finish` when a task is done.
+- Using Cursor, Codex, Gemini CLI, GitHub Copilot or Grok Build? Email [support@oathlayer.com](mailto:support@oathlayer.com).
 
 ## Pricing
 
-Pay for what you use. One credit per check. Credits are valid for 12 months. No subscriptions.
+One completed check uses one credit. No credit is used for Clarity Needed or when no Doc ID is produced. Checking any Doc ID is always free. Annual plans get 2 months free.
 
-From $9 for 500 verifications. See [oathlayer.com](https://oathlayer.com/#pricing).
+| Plan | Price | Credits per month |
+| --- | --- | --- |
+| Personal | $19 / month | 150 |
+| Students | $39 / month | 500 |
+| Academics, Writers, Researchers | $79 / month | 1,000 |
+| Professional | $149 / month | 2,500 |
+| Team (principal + 5 users) | $449 / month | 8,000 |
+| Heavy use / AI agents | $999 / month | 18,000 |
+| Developers: Light / Medium / Heavy | $149 / $449 / $999 per month | 2,500 / 8,000 / 18,000 |
+
+**Top-ups:** $29 for 300 credits, $99 for 1,200 credits, $249 for 3,500 credits. Monthly credits are used first; top-up credits are kept for up to 12 months.
+
+**Free trial:** 5 free credits, no card needed. Start at [oathlayer.com/signup](https://oathlayer.com/signup).
+
+Full details: [oathlayer.com/pricing](https://oathlayer.com/pricing)
 
 ## Contact
 
-[oathlayer.com/contact](https://oathlayer.com/contact)
+[oathlayer.com/contact](https://oathlayer.com/contact) · [support@oathlayer.com](mailto:support@oathlayer.com) · [Privacy Policy](https://oathlayer.com/privacy-policy) · [Terms of Service](https://oathlayer.com/terms-of-service)
+
+The plugin files in this repository are released under the MIT license. The Oathlayer service is governed by its Terms of Service.
