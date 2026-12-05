@@ -38,6 +38,7 @@ Oathlayer is an independent check on AI. It checks answers against public and of
 - When hidden text that could carry instructions for AI is found, the check stops.
 - When there are numerous prompts aimed at AI, a person must accept responsibility before the check continues.
 - Oathlayer never follows these instructions. This applies on the website, to agents and to the API.
+- If Oathlayer stops one of your agents' checks, or finds instructions aimed at AI, we email you that day to let you know. We never keep the text.
 
 **AI Agent Permissions**
 - Rules live in Oathlayer, outside the agent, so the agent cannot change or forget them.
