@@ -26,8 +26,18 @@ Oathlayer is an independent check on AI. It checks answers against public and of
 - **Quote checks:** words in quotation marks before a case citation are checked word for word against the opinion. Any difference is shown, and your text is never changed.
 
 **Documents**
-- Upload a PDF or Word file and every claim and citation in it is checked, with one report Doc ID.
-- Warns about hidden instructions aimed at AI (prompt injection).
+- Paste a document, or upload a PDF or Word file, and every citation, quote and statement in it is checked.
+- False statements are marked **Not true**.
+- Checks whether each cited source actually supports the sentence it sits with, and marks it **Not supported** when it doesn't.
+- One Report ID for the whole document. Anyone with the Report ID can paste the document on the Verify page to see whether it matches what was checked (document fingerprint). Only a code is saved, never the text.
+
+**Compare two documents**
+- Paste two versions and see every citation that was changed, added or removed. Free, and nothing is saved.
+
+**Hidden text and prompts aimed at AI**
+- When hidden text that could carry instructions for AI is found, the check stops.
+- When there are numerous prompts aimed at AI, a person must accept responsibility before the check continues.
+- Oathlayer never follows these instructions. This applies on the website, to agents and to the API.
 
 **AI Agent Permissions**
 - Rules live in Oathlayer, outside the agent, so the agent cannot change or forget them.
@@ -39,7 +49,7 @@ Oathlayer is an independent check on AI. It checks answers against public and of
 **Memory and safety**
 - Verified memory: confirmed facts are reused for free for 30 days.
 - Watch: remembered facts are re-checked every week, and you are told if one changes.
-- Prompt injection check on agent messages and documents.
+- Hidden-instruction check on agent messages.
 
 ## The Six Pillars of Trust
 
@@ -67,8 +77,9 @@ Oathlayer is an independent check on AI. It checks answers against public and of
 | **Close but Changed** | Each difference is listed, with the real wording below. |
 | **Not Found in This Case** | The opinion was found, but it does not contain these words. |
 | **Could Not Be Checked** | No free copy of the opinion could be opened. Oathlayer says why. |
+| **Found, Syllabus Point Mismatched** | The words are in the opinion, but under a different syllabus point than the one given. |
 
-Citation checks confirm the citation and the quote, not whether the case supports your argument.
+To check whether a source supports a statement, ask Oathlayer directly, for example: "Does [source] support the proposition that [statement]?"
 
 ## Ways to use it
 
@@ -81,7 +92,7 @@ Citation checks confirm the citation and the quote, not whether the case support
   ```
 - **Claude Code hooks** for AI Agent Permissions and Work checks: see [oathlayer.com/docs](https://oathlayer.com/docs).
 - **API** for any app or agent: [oathlayer.com/docs](https://oathlayer.com/docs). Call `/api/gate` before an action and `/api/gate/finish` when a task is done.
-- Using Cursor, Codex, Gemini CLI, GitHub Copilot or Grok Build? Email [support@oathlayer.com](mailto:support@oathlayer.com).
+- Using another AI tool? Email [support@oathlayer.com](mailto:support@oathlayer.com).
 
 ## Pricing
 
