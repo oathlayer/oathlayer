@@ -1,6 +1,6 @@
 {
   "name": "oathlayer",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Verify AI answers, legal citations and quotes against public and official sources, with a permanent Doc ID for every check.",
   "author": {
     "name": "Oathlayer",
