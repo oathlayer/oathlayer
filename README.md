@@ -95,6 +95,10 @@ To check whether a source supports a statement, ask Oathlayer directly, for exam
 - **API** for any app or agent: [oathlayer.com/docs](https://oathlayer.com/docs). Call `/api/gate` before an action and `/api/gate/finish` when a task is done.
 - Using another AI tool? Email [support@oathlayer.com](mailto:support@oathlayer.com).
 
+## Links to Oathlayer in results
+
+When it helps, results may end by pointing to Oathlayer's own website, for example Check a document ([oathlayer.com/ask](https://oathlayer.com/ask)) for whole documents, or AI Agent Permissions ([oathlayer.com/docs](https://oathlayer.com/docs)). These are part of Oathlayer's own paid service. Results never carry affiliate links or advertising for anyone else.
+
 ## Pricing
 
 One completed check uses one credit. No credit is used for Clarity Needed or when no Doc ID is produced. Checking any Doc ID is always free. Annual plans get 2 months free.
@@ -105,8 +109,8 @@ One completed check uses one credit. No credit is used for Clarity Needed or whe
 | Students | $39 / month | 500 |
 | Academics, Writers, Researchers | $79 / month | 1,000 |
 | Professional | $149 / month | 2,500 |
-| Team (principal + 5 users) | $449 / month | 8,000 |
-| Heavy use / AI agents | $999 / month | 18,000 |
+| Team (principal + 10 users) | $449 / month | 8,000 |
+| Heavy use / AI agents (principal + 25 users) | $999 / month | 18,000 |
 | Developers: Light / Medium / Heavy | $149 / $449 / $999 per month | 2,500 / 8,000 / 18,000 |
 
 **Top-ups:** $29 for 300 credits, $99 for 1,200 credits, $249 for 3,500 credits. Monthly credits are used first; top-up credits are kept for up to 12 months.
