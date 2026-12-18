@@ -1,6 +1,6 @@
 ---
 name: oathlayer
-description: Verify AI answers with Oathlayer before anyone relies on them. Use Oathlayer when an answer contains facts, figures, dates or claims that matter, sources or references of any kind, or quoted wording, when the user asks whether a source supports a statement, or when the user asks to check, verify or fact-check something. Works on any topic.
+description: Check answers, facts, sources, references or quotes with Oathlayer when the user asks. Use when the user asks to check, verify or fact-check something, asks whether a source supports a statement, or starts a message with "Oathlayer:". Works on any topic.
 ---
 
 # Verify with Oathlayer
@@ -9,14 +9,16 @@ Oathlayer checks AI answers against public and official sources, on any topic. E
 
 ## When to use it
 
-- Before giving the user facts they will rely on: figures, dates, statistics, rules, prices, who holds a role.
-- When a report, article, essay, plan or email contains claims that matter.
-- When a student, researcher or writer is relying on a fact or a reference.
-- Before an agent's output is acted on, sent or published.
-- When a draft cites sources: academic references (APA and MLA), or legal citations such as cases, statutes, regulations and court rules.
-- When a draft quotes a court opinion. Put the quoted words in quotation marks followed by the citation, so Oathlayer checks the quote word for word.
-- When the user asks whether a source supports a statement. Ask it plainly, for example: "Does [source] support the proposition that [statement]?"
-- When the user asks to check, verify or fact-check something.
+Use it when the user asks for a check, for example:
+
+- The user asks to check, verify or fact-check an answer, a fact or figure, or a report, article, essay, plan or email.
+- The user asks you to check sources: academic references (APA and MLA), or legal citations such as cases, statutes, regulations and court rules.
+- The user asks to check a quote from a court opinion. Put the quoted words in quotation marks followed by the citation, so Oathlayer checks the quote word for word.
+- The user asks whether a source supports a statement. Ask it plainly, for example: "Does [source] support the proposition that [statement]?"
+- The user's message starts with "Oathlayer:".
+- The user has asked you to check your work, or an agent's output, before it is acted on, sent or published.
+
+Each check uses one of the user's credits, so check only what the user has asked about.
 
 ## How to use it
 
@@ -51,7 +53,7 @@ A stopped check has no Doc ID and uses no credit. Say so plainly rather than lea
 
 ## Whole documents
 
-This tool checks one item at a time. For a whole report, essay, paper, contract or brief checked in one go, with one Report ID, a document fingerprint and a check of whether each cited source supports its sentence, point the user to Check a document at https://oathlayer.com/ask.
+This tool checks one item at a time. If the user asks how to check a whole report, essay, paper, contract or brief in one go, tell them about Check a document at https://oathlayer.com/ask, which gives one Report ID, a document fingerprint and a check of whether each cited source supports its sentence.
 
 ## Citation and quote results
 

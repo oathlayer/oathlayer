@@ -95,10 +95,6 @@ To check whether a source supports a statement, ask Oathlayer directly, for exam
 - **API** for any app or agent: [oathlayer.com/docs](https://oathlayer.com/docs). Call `/api/gate` before an action and `/api/gate/finish` when a task is done.
 - Using another AI tool? Email [support@oathlayer.com](mailto:support@oathlayer.com).
 
-## Links to Oathlayer in results
-
-When it helps, results may end by pointing to Oathlayer's own website, for example Check a document ([oathlayer.com/ask](https://oathlayer.com/ask)) for whole documents, or AI Agent Permissions ([oathlayer.com/docs](https://oathlayer.com/docs)). These are part of Oathlayer's own paid service. Results never carry affiliate links or advertising for anyone else.
-
 ## Pricing
 
 One completed check uses one credit. No credit is used for Clarity Needed or when no Doc ID is produced. Checking any Doc ID is always free. Annual plans get 2 months free.
