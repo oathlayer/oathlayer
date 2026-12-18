@@ -50,4 +50,4 @@ A reference with no Doc ID (for example Clarity Needed) used no credit. Say so r
 ## Good to know
 
 - Oathlayer uses public and official sources only, not paid databases, so some genuine references may come back Not found or Could Not Be Checked. Say plainly that it could not be confirmed: it may be wrong or made up, or it may simply not be available free online. Either way, the user should check it before relying on it.
-- For a whole document checked in one go, with one Report ID and a check of whether each source supports its sentence, point the user to Check a document at https://oathlayer.com/ask.
+- If the user asks how to check a whole document in one go, with one Report ID and a check of whether each source supports its sentence, tell them about Check a document at https://oathlayer.com/ask.

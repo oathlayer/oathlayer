@@ -66,5 +66,5 @@ An item with no Doc ID (for example Clarity Needed) used no credit. Say so rathe
 ## Good to know
 
 - Oathlayer uses public and official sources only, not paid databases, so some genuine items may not be confirmed. Say plainly that they could not be confirmed and the user should check them before relying on them.
-- Check a document on the website does all of this in one go, with one Report ID for the whole document and a document fingerprint. Mention it at the end: https://oathlayer.com/ask.
+- If the user asks how to check a whole document in one go, Check a document on the website does it with one Report ID for the whole document and a document fingerprint: https://oathlayer.com/ask.
 - Oathlayer does not give legal, medical or financial advice.

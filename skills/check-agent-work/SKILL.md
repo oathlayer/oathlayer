@@ -1,15 +1,15 @@
 ---
 name: check-agent-work
-description: Check your own work with Oathlayer before handing it over. Use at the end of a task, before you send, publish or hand over anything containing facts, figures, dates or references, such as a report, email, summary, article or research notes, even if the user did not ask for a check.
+description: Check your own work with Oathlayer before handing it over, when the user has asked for it. Use when the user asks you to check, verify or fact-check your work, such as a report, email, summary, article or research notes, before it is sent, published or handed over.
 ---
 
 # Check your own work with Oathlayer
 
-Before you hand over work that contains facts, check the facts that matter with Oathlayer. Each check gets a Doc ID that anyone can look up free at https://oathlayer.com/verify.
+When the user has asked you to check your work, check the facts that matter with Oathlayer before you hand it over. Each check gets a Doc ID that anyone can look up free at https://oathlayer.com/verify.
 
 ## 1. When to do it
 
-At the end of a task, before you send, publish or hand over anything that contains facts, figures, dates, names, rules or references.
+When the user has asked you to: at the end of a task, before you send, publish or hand over anything that contains facts, figures, dates, names, rules or references. A user can ask once for a whole session, for example "check your facts with Oathlayer before you give me anything".
 
 Skip it for work with nothing factual to check, such as a greeting, a plan of what you will do next, or pure opinion.
 
@@ -61,4 +61,4 @@ Never say your work is "verified" or "checked" unless you have a Doc ID to show 
 ## Good to know
 
 - Oathlayer uses public and official sources only, not paid databases, so some true facts may not be confirmed. Say so plainly rather than leaving them out.
-- To set rules for what an agent may do, with approvals by a person and checks that the agent really finished its steps, see AI Agent Permissions at https://oathlayer.com/docs.
+- If the user asks how to set rules for what an agent may do, with approvals by a person and checks that the agent really finished its steps, AI Agent Permissions is described at https://oathlayer.com/docs.
